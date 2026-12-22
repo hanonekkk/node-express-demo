@@ -17,7 +17,7 @@ app.use((req, res, next) => {
     next();
 });
 
-// Strona główna – lista plików
+// Trasa główna – wyświetlanie publicznych plików z katalogu www
 app.get("/", (req, res) => {
     const files = fs.readdirSync(
         path.join(__dirname, "www")
