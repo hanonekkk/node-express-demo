@@ -37,5 +37,5 @@ app.get("/", (req, res) => {
 app.use(express.static(path.join(__dirname, "www")));
 
 app.listen(3000, () => {
-    console.log("Serwer działa: http://localhost:3000");
+    console.log("Serwer działa na http://localhost:3000");
 });
